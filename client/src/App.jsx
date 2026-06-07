@@ -10,7 +10,7 @@ function App() {
   return (
     <div className="app">
       <header>
-        <h1>🛎️ Worknoon Support Assistant</h1>
+        <h1> Worknoon Support Assistant</h1>
         <p>Submit your request and our AI will assist you instantly.</p>
       </header>
 
