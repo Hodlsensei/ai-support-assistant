@@ -54,7 +54,8 @@ ${customerContext}`;
     );
 
     const data = await response.json();
-    const aiReply = data.result.response;
+    console.log("Cloudflare response:", JSON.stringify(data));
+    const aiReply = data.result?.response || data.result?.generated_text || "No response generated.";
     res.json({ reply: aiReply, customer: customer || null });
   } catch (error) {
     console.error("Cloudflare AI error:", error);
